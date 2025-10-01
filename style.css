@@ -1,0 +1,73 @@
+.navigation{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.nav-name{
+    
+    font-family: "Playfair Display", serif;
+    font-weight: bold;
+    font-size: 25px;
+    color: black;
+}
+.nav-bar a {
+    color: black;           /* makes link black */
+    text-decoration: none;  /* removes underline */
+    font-weight: bold;      /* optional, if you want bold */
+    font-family: "Playfair Display", serif; /* optional, for font */
+    font-size: 18.5px;
+    padding: 30px;
+}
+.hero img{
+    width: 80%;
+    height: 70vh;
+   
+}
+.hero{
+    display: flex;
+    justify-content: center;
+}
+.hero-page{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+.hero-name{
+    font-family: "Playfair Display", serif;
+    font-weight: bold;
+    font-size: 25px;
+    color: black;
+}
+.hero-para{
+    font-family: "Playfair Display", serif;
+    font-weight: bold;
+    font-size: 17px;
+    color: black;
+    max-width: 900px;   /* limits width, leaves space on sides */
+    width: 70%;       
+    text-align: center;  /* responsive width */
+    border-bottom: 3px solid black;  /* line below */
+    padding-bottom: 20px;        /* space between paragraph and line */
+    margin-top: 10px;
+   
+}
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.footer p{
+    font-family: "Playfair Display", serif;
+    color: black;
+    font-weight: lighter;
+}
+.footer a i{
+    width:30px; 
+    height:30px;
+    margin:8px;
+    
+}
